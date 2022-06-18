@@ -2,6 +2,7 @@
 
 ### Informacion Util
 - [Uso de la api](https://github.com/fagustin07/UNQUE-PostInscripciones-backend/wiki/Uso-de-la-api#endpoints)
+- [Flujo de la aplicación](https://github.com/fagustin07/UNQUE-PostInscripciones-backend/wiki/Flujo-para-un-correcto-funcionamiento-de-la-aplicaci%C3%B3n)
 
 ### Diagrama de relaciones
 
